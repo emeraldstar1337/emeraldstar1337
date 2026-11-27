@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "login": "emeraldstar1337",
+  "seed": "#00A86B",
+  "seedFromAvatar": false,
+  "scheme": "vibrant",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "about",
+    "stats",
+    "streak",
+    "wave",
+    "socials",
+    "stack",
+    "projects",
+    "buttons"
+  ],
+  "hidden": [
+    "socials",
+    "stack",
+    "projects",
+    "buttons"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "emerald star",
+    "subtitle": "the morning star has fallen",
+    "typing": false,
+    "avatarShape": "gem",
+    "chips": []
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "palette",
+        "label": "Into Material 3 Expressive design"
+      },
+      {
+        "icon": "music_note",
+        "label": "Building Riff — open-source M3E Android music player",
+        "url": "https://github.com/emeraldstar1337/Riff"
+      },
+      {
+        "icon": "movie",
+        "label": "Building CineTrack — open-source M3E Android movie & TV tracker",
+        "url": "https://github.com/emeraldstar1337/CineTrack"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": []
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": []
+  }
+}

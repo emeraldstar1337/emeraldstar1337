@@ -1,13 +1,13 @@
 {
- "key": "cefe6cc8",
- "stars": 4,
- "contributions": 205,
- "repos": 4,
+ "key": "ca6cceb7",
+ "stars": 5,
+ "contributions": 206,
+ "repos": 5,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   1526439
+   2045586
   ],
   [
    "JavaScript",
@@ -128,7 +128,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 4,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 3
  },
  "pins": [],
@@ -159,6 +159,26 @@
     "media3",
     "music-player",
     "offline-music-player"
+   ]
+  },
+  {
+   "name": "klavia",
+   "url": "https://github.com/emeraldstar1337/klavia",
+   "text": "100% offline Android keyboard (IME) built with Jetpack Compose and Material 3 Expressive",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "ime",
+    "jetpack-compose",
+    "keyboard",
+    "kotlin",
+    "material-3",
+    "material-3-expressive",
+    "offline",
+    "open-source",
+    "privacy"
    ]
   },
   {

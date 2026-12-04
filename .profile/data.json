@@ -1,13 +1,21 @@
 {
- "key": "ca6cceb7",
+ "key": "e1d21d3",
  "stars": 5,
- "contributions": 206,
- "repos": 5,
+ "contributions": 208,
+ "repos": 6,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   2045586
+   2066599
+  ],
+  [
+   "TypeScript",
+   679086
+  ],
+  [
+   "Rust",
+   380322
   ],
   [
    "JavaScript",
@@ -15,15 +23,15 @@
   ],
   [
    "CSS",
-   14730
+   135605
   ],
   [
    "HTML",
-   9016
+   9313
   ],
   [
-   "Python",
-   3040
+   "Nix",
+   4955
   ]
  ],
  "days": [
@@ -128,7 +136,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 3,
     "day": 4,
     "today": true
    },
@@ -199,6 +207,24 @@
     "movie-tracker",
     "open-source",
     "tv-tracker"
+   ]
+  },
+  {
+   "name": "throne-m3e",
+   "url": "https://github.com/emeraldstar1337/throne-m3e",
+   "text": "Unofficial Material 3 Expressive Linux desktop UI client (beta) for Throne 1.4.0+",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "archlinux",
+    "linux",
+    "material-3",
+    "nixos",
+    "tauri",
+    "throne",
+    "vpn",
+    "wayland"
    ]
   },
   {

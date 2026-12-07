@@ -1,5 +1,5 @@
 {
- "key": "441953df",
+ "key": "474c30be",
  "stars": 5,
  "contributions": 209,
  "repos": 6,
@@ -113,9 +113,13 @@
    {
     "c": 1,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
